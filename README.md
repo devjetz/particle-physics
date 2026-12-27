@@ -10,6 +10,8 @@ Particle Physics gives selected vanilla particles more natural movement. Falling
 
 This is a client-side visual mod. It does not add particle types, blocks, items, or gameplay content.
 
+Anyone is permitted to use this mod in their modpacks :)
+
 ## Features
 
 ### Falling leaves
@@ -68,6 +70,5 @@ For Minecraft 26.2, pass the version properties:
 ```
 
 Build artifacts are written to `fabric/build/libs/` and `neoforge/build/libs/`.
-
 
 ***This code has been written with AI.***
